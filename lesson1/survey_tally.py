@@ -1,7 +1,7 @@
 # Course 3, Lesson 1: Survey tally
 # How did you get to school today? One answer per student.
 
-responses = ["bus", "car", "bus", "walk", "bus", "car"]
+responses = ["bus", "car", "bus", "walk", "bus", "car", "bus"]
 
 def tally(answers):
     """Count how many times each answer appears."""
