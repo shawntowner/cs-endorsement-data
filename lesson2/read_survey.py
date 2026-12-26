@@ -1,4 +1,4 @@
-# Course 3, Lesson 2: Read the survey table
+#  Course 3, Lesson 2: Read the survey table
 
 import os
 import requests
