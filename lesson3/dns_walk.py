@@ -4,8 +4,8 @@
 import os
 import requests
 
-host = os.environ.get("SUPABASE_URL").replace("https://", "")
-zones = [".", "co", "supabase.co"]
+host = "sccpss.com"
+zones = [".", "com", "sccpss.com"]
 
 def ask(name, record_type):
     """Ask Google's public DNS one question. Return the list of answers."""
